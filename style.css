@@ -1,0 +1,22 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.8rem;
+}
+
+.myContainer {
+  max-width: 1140px;
+  border: 2px solid blue;
+  margin: 0 auto;
+}
+.hero {
+  border: 2px solid red;
+  height: 120dvh;
+}
