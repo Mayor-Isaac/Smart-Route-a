@@ -3,43 +3,102 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Smart Route | Safer Roads, Smarter Solutions</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="shortcut icon" href="" type="image/x-icon" />
     <script defer src="./script.js"></script>
+    <link rel="shortcut icon" href="./Assets/icon.jpg" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css -->
+    <title>Smart Route | Safer Roads, Smarter Solutions</title>
   </head>
   <body>
-    <div class="myContainer">
-      <!--HEADING -->
-      <div id="home">
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illo similique
-        tenetur corporis ex quaerat voluptate, quibusdam cupiditate. Quasi
-        laudantium, et error beatae veniam aperiam tempore neque blanditiis fuga
-        ducimus. Quod!
-      </div>
-      <!-- HERO -->
+    <section class="header-container">
+      <header>
+        <div class="logo">
+          <h3><span class="title font">Smart</span> Route</h3>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="#feature">About</a></li>
+            <li><a href="#footer">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
       <div class="hero">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, qui
-        earum! Provident voluptatibus numquam perferendis ipsum expedita ducimus
-        recusandae consequatur autem nihil, pariatur, fugiat sunt blanditiis
-        nemo tempora iure consequuntur?
+        <div class="hero-text">
+          <div>
+            <h1>Is your road safe?</h1>
+            <h2>Find out Now !!!</h2>
+          </div>
+          <p>
+            Take action with real-time monitoring of road anomalies on your way.
+          </p>
+          <div class="btn-container">
+            <button><a href="">Contact Us</a></button>
+            <button>
+              <a href="">Read More</a>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="circle"></div>
+          <img src="./Assets/try.png" alt="A white car image" />
+        </div>
       </div>
-      <!-- FEATURES -->
-      <div class="feature" id="feature">feature</div>
-
-      <!-- HOW IT WORLS -->
-
-      <!-- CTA -->
-      <button class="btn">Click Me</button>
-      <button class="btn"><a href="#home">Home</a></button>
-      <!-- TESTIMONIALS -->
-
-      <!-- ABOUT TEAM -->
-
-      <!-- CONTACT US -->
-
-      <!-- FOOTER -->
-    </div>
+    </section>
+    <section class="divider">
+      <div class="custom-shape-divider-bottom-1742540954">
+        <svg
+          data-name="Layer 1"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+            class="shape-fill"
+          ></path>
+        </svg>
+      </div>
+    </section>
+    <section id="feature">
+      <div>
+        <h1>Our Product Features</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Et fuga
+          reprehenderit neque tenetur vel quasi!
+        </p>
+      </div>
+    </section>
+    <!-- <div class="divider">
+      <div class="custom-shape-divider-top-1742544568">
+        <svg
+          data-name="Layer 1"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+            class="shape-fill"
+          ></path>
+        </svg>
+      </div>
+    </div> -->
+    <footer id="footer">
+      <div><i class="fa-brands fa-facebook"></i></div>
+      <div><i class="fa-brands fa-x-twitter"></i></div>
+      <div><i class="fa-brands fa-instagram"></i></div>
+      <div><i class="fa-brands fa-linkedin"></i></div>
+      <div><i class="fa-solid fa-envelope"></i></div>
+    </footer>
   </body>
 </html>
