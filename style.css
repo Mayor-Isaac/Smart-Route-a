@@ -25,10 +25,10 @@ a {
 } */
 
 .header-container {
-  /* background-color: #004225; */
-  background: linear-gradient(to bottom, #004225 93%, white 7%);
+  background-color: #004225;
+  /* background: linear-gradient(to bottom, #004225 98%, white 2%); */
   color: #ffffff;
-  height: 450px;
+  height: 600px;
 }
 header {
   display: flex;
@@ -59,6 +59,11 @@ ul > li > a {
 ul > li > a:hover {
   font-size: 2.2rem;
   border-bottom: 2px solid #39ff14;
+}
+.menu {
+  display: none;
+  cursor: pointer;
+  color: #39ff14;
 }
 
 /* HERO */
@@ -194,6 +199,73 @@ section:nth-of-type(3) {
   color: #39ff14;
   font-style: italic;
 }
+
+/* How itworks */
+.how-it-works {
+  margin: 4rem 0;
+  padding: 1rem 4rem;
+}
+.how-it-works h1 {
+  text-align: center;
+  margin: 2rem 0;
+  font-size: 5rem;
+}
+.how-it-works em {
+  color: #39ff14;
+}
+.how-it-works .container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.container div {
+  border: 2px solid #004225;
+  cursor: pointer;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 2rem;
+}
+
+.container h3 {
+  color: #39ff14;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+  margin: 4rem 0;
+  padding: 2rem 4rem;
+}
+.testimonial h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 5rem;
+}
+.testimonial-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+}
+.testimonial-container div {
+  background-color: #004225;
+  border-top-left-radius: 35px;
+  border-bottom-right-radius: 35px;
+  padding: 1.5rem 3rem;
+  color: #ffffff;
+}
+.testimonial-container h2 {
+  color: #39ff14;
+  margin: 1rem 0 1.5rem;
+}
+.testimonial-container h2::after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background-color: #39ff14;
+  display: block;
+}
+/* Footer */
 footer {
   background-color: #004225;
   color: #ffffff;
@@ -233,7 +305,8 @@ footer > p {
   margin-top: 10px;
   text-align: center;
 }
-/////////////////////////////////////////////////////
+
+/* Divider */
 .divider {
   position: relative;
 }
@@ -256,11 +329,6 @@ footer > p {
 
 .custom-shape-divider-bottom-1742561351 .shape-fill {
   fill: #ffffff;
-}
-.menu {
-  display: none;
-  cursor: pointer;
-  color: #39ff14;
 }
 
 @media (max-width: 1000px) {
