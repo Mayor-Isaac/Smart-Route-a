@@ -1,8 +1,29 @@
 "use strict";
-const btns = document.querySelectorAll(".btn");
+const readMoreBtns = document.querySelectorAll(".btn-more");
+const testimonies = document.querySelectorAll(".testimony");
 
-btns.forEach((btn) => {
-  btn.addEventListener("click", function () {
-    alert("Hello");
+let showFullText = false;
+
+readMoreBtns.forEach((btn) => {
+  const paragraph = btn.previousElementSibling;
+
+  const fullText = paragraph.textContent;
+  const slicedText =
+    paragraph.textContent.split(" ").slice(0, 30).join(" ") + "...";
+
+  // console.log(slicedText);
+  // console.log(paragraph.textContent);
+  paragraph.textContent = slicedText;
+
+  btn.addEventListener("click", () => {
+    if (showFullText === false) {
+      paragraph.textContent = fullText;
+      btn.textContent = "Show Less";
+      showFullText = true;
+    } else {
+      paragraph.textContent = slicedText;
+      showFullText = false;
+      btn.textContent = "Show More";
+    }
   });
 });
