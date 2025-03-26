@@ -121,14 +121,14 @@ ul > li > a:hover {
   color: #39ff14;
 }
 .hero-image {
-  width: 100%;
+  width: 95%;
   position: relative;
-  text-align: right;
+  text-align: center;
   height: 400px;
   z-index: 5;
 }
 .hero-image img {
-  width: 100%;
+  width: 65%;
   height: 100%;
 }
 .circle {
@@ -334,11 +334,12 @@ section:nth-of-type(3) {
   align-items: center;
   justify-content: space-between;
   height: 500px;
-  background: url(./Assets/bg-img.jpg) no-repeat center;
+  background: url(./Assets/new-bg.webp) no-repeat center/cover;
 }
 .cta h1 {
   font-size: 5rem;
-  color: #ffffff;
+  padding: 0 1rem;
+  background-color: rgb(255, 255, 255, 0.45);
 }
 .cta strong {
   color: #39ff14;
@@ -347,7 +348,7 @@ section:nth-of-type(3) {
 .cta .form {
   text-align: center;
   padding: 3rem;
-  background-color: #ffffff;
+  background-color: rgb(255, 255, 255, 0.65);
   border-radius: 5px;
 }
 .cta h2 {
@@ -371,6 +372,11 @@ section:nth-of-type(3) {
   padding: 1.5rem;
   font-size: 1.5rem;
   border: none;
+}
+.form input:focus {
+  background-color: transparent;
+  border: 2px solid #004225;
+  color: #004225;
 }
 input::placeholder {
   color: inherit;
@@ -538,6 +544,7 @@ footer > p {
     flex-direction: column;
     height: auto;
     gap: 20px;
+    background-image: url("./Assets/bg-mobile.webp");
   }
   .cta h1 {
     color: #004225;

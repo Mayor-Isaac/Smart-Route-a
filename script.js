@@ -27,3 +27,10 @@ readMoreBtns.forEach((btn) => {
     }
   });
 });
+
+document.querySelector(".get").addEventListener("click", () => {
+  document
+    .querySelectorAll(".form input")
+    .forEach((el) => console.log((el.value = "")));
+  // alert("Click");
+});
